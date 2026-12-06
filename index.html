@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein Adda - Real Food, Real Nutrition, Real You</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #121212;
+            color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="bg-[#121212] text-gray-100 min-h-screen flex flex-col justify-between">
+
+    <!-- Header / Navbar -->
+    <header class="bg-[#1a1a1a] border-b border-green-500/30 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-green-500 text-black font-bold p-2 rounded-xl text-xl flex items-center justify-center shadow-md">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-extrabold tracking-wider text-white">PROTEIN <span class="text-green-500">ADDA</span></h1>
+                    <p class="text-xs text-gray-400 tracking-wide font-medium">REAL FOOD • REAL NUTRITION • REAL YOU</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 text-sm">
+                <span class="bg-green-950 border border-green-500/50 text-green-300 px-3 py-1 rounded-full text-xs font-semibold">
+                    <i class="fa-solid fa-shield-halved mr-1"></i> FSSAI: 203261010005017
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-5xl mx-auto px-4 py-8 flex-grow w-full">
+        
+        <!-- Hero Section -->
+        <section class="text-center mb-12">
+            <h2 class="text-4xl sm:text-5xl font-black text-white mb-3">Fuel Your Fitness Journey</h2>
+            <p class="text-gray-400 max-w-xl mx-auto text-sm sm:text-base">Fresh, wholesome, and power-packed nutrition designed to keep you energized. Order your favorite meal directly via WhatsApp!</p>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="mb-14">
+            <div class="flex items-center justify-between mb-8 border-b border-gray-800 pb-3">
+                <h3 class="text-2xl font-bold text-green-400 flex items-center gap-2">
+                    <i class="fa-solid fa-utensils"></i> Our Menu
+                </h3>
+                <span class="text-xs text-gray-400">Tap order to chat on WhatsApp</span>
+            </div>
+
+            <!-- Regular Items Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                
+                <!-- Item: High Protein Oats Bowl -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">High Protein Oats Bowl</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹99</p>
+                    </div>
+                    <button onclick="orderItem('High Protein Oats Bowl', 99)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+                <!-- Item: Classic Oats Bowl -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Classic Oats Bowl</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹79</p>
+                    </div>
+                    <button onclick="orderItem('Classic Oats Bowl', 79)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+                <!-- Item: Muesli Bowl -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Muesli Bowl</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹79</p>
+                    </div>
+                    <button onclick="orderItem('Muesli Bowl', 79)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+                <!-- Item: Healthy Sandwich -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Healthy Sandwich</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹79</p>
+                    </div>
+                    <button onclick="orderItem('Healthy Sandwich', 79)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+                <!-- Item: Sprouts Salad -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Sprouts Salad</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹49</p>
+                    </div>
+                    <button onclick="orderItem('Sprouts Salad', 49)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+                <!-- Item: Coco Milk Shake -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Coco Milk Shake</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹59</p>
+                    </div>
+                    <button onclick="orderItem('Coco Milk Shake', 59)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+                <!-- Item: Sattu Shake (with Water) -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Sattu Shake <span class="text-xs text-gray-400 block">(with Water)</span></h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹39</p>
+                    </div>
+                    <button onclick="orderItem('Sattu Shake (with Water)', 39)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+                <!-- Item: Whey Protein Shake -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-4 flex items-center justify-between shadow-md">
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Whey Protein Shake</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-1">₹139</p>
+                    </div>
+                    <button onclick="orderItem('Whey Protein Shake', 139)" class="bg-green-600 hover:bg-green-500 text-black font-bold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg transition transform active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Combos Section Heading -->
+            <div class="flex items-center justify-between mb-6 border-b border-gray-800 pb-3 mt-10">
+                <h3 class="text-2xl font-bold text-green-400 flex items-center gap-2">
+                    <i class="fa-solid fa-fire"></i> Special Combos & Extras
+                </h3>
+            </div>
+
+            <!-- Combos Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                
+                <!-- Combo 1 -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-5 flex flex-col justify-between shadow-md">
+                    <div>
+                        <span class="bg-green-500/10 text-green-400 border border-green-500/30 text-xs px-2.5 py-1 rounded-full font-semibold">COMBO</span>
+                        <h4 class="font-bold text-base text-white mt-3">Healthy Sandwich & Coco Milkshake</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-2">₹129</p>
+                    </div>
+                    <button onclick="orderItem('Combo: Healthy Sandwich & Coco Milkshake', 129)" class="mt-4 w-full bg-green-600 hover:bg-green-500 text-black font-bold py-2.5 rounded-xl text-sm flex items-center justify-center gap-2 shadow-lg transition">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order Combo
+                    </button>
+                </div>
+
+                <!-- Combo 2 -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-5 flex flex-col justify-between shadow-md">
+                    <div>
+                        <span class="bg-green-500/10 text-green-400 border border-green-500/30 text-xs px-2.5 py-1 rounded-full font-semibold">COMBO</span>
+                        <h4 class="font-bold text-base text-white mt-3">High Protein Oats Bowl & Sattu Shake</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-2">₹129</p>
+                    </div>
+                    <button onclick="orderItem('Combo: High Protein Oats Bowl & Sattu Shake', 129)" class="mt-4 w-full bg-green-600 hover:bg-green-500 text-black font-bold py-2.5 rounded-xl text-sm flex items-center justify-center gap-2 shadow-lg transition">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order Combo
+                    </button>
+                </div>
+
+                <!-- Water Bottle -->
+                <div class="bg-[#1e1e1e] border border-gray-800 hover:border-green-500/50 transition-all rounded-2xl p-5 flex flex-col justify-between shadow-md">
+                    <div>
+                        <span class="bg-blue-500/10 text-blue-400 border border-blue-500/30 text-xs px-2.5 py-1 rounded-full font-semibold">EXTRA</span>
+                        <h4 class="font-bold text-base text-white mt-3">Water Bottle</h4>
+                        <p class="text-green-400 font-extrabold text-xl mt-2">₹10</p>
+                    </div>
+                    <button onclick="orderItem('Water Bottle', 10)" class="mt-4 w-full bg-green-600 hover:bg-green-500 text-black font-bold py-2.5 rounded-xl text-sm flex items-center justify-center gap-2 shadow-lg transition">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Co-Founder Section -->
+        <section class="mb-12 bg-[#1a1a1a] border border-gray-800 rounded-2xl p-6 sm:p-8 max-w-xl mx-auto text-center shadow-xl">
+            <h3 class="text-xl font-bold text-white mb-6 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-user-tie text-green-500"></i> Meet The Co-Founder
+            </h3>
+            <div class="flex flex-col items-center">
+                <!-- Co-founder Image -->
+                <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-4 border-green-500 shadow-lg mb-4 bg-gray-800">
+                    <img src="1000057607.png" alt="Co-Founder" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-lg font-bold text-white">Protein Adda Team</h4>
+                <p class="text-xs text-green-400 uppercase tracking-widest font-semibold mt-1">Co-Founder</p>
+                <p class="text-xs text-gray-400 mt-3 max-w-sm">Dedicated to bringing clean, high-quality, and affordable nutrition right to your daily routine.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1a1a] border-t border-gray-800 text-center py-6 text-xs text-gray-400">
+        <p class="font-medium text-white mb-1">Protein Adda © 2026. All Rights Reserved.</p>
+        <p>Real Food • Real Nutrition • Real You</p>
+    </footer>
+
+    <!-- WhatsApp Redirect Script -->
+    <script>
+        function orderItem(itemName, itemPrice) {
+            const phoneNumber = "919395542902"; // WhatsApp phone number provided
+            const message = `Hello Protein Adda! I would like to order:\n\n*${itemName}* - ₹${itemPrice}\n\nPlease confirm my order.`;
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
